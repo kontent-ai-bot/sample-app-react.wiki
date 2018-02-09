@@ -164,7 +164,9 @@ class App extends Component {
 export default App;
 ```
 
+# Example
 Whole example is stored in the https://github.com/Kentico/cloud-sample-app-react/tree/master/examples/hoc.
+I have generated the react app using [create-react-app](https://github.com/facebook/create-react-app) npm package an then I went through the steps above.
 To run it just enter this folder and run:
 ```
 npm install
