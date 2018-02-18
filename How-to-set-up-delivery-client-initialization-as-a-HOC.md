@@ -75,7 +75,7 @@ export default function withDeliveryClient(config) {
   };
 }
 ```
-5. I would like to use the separation for [presentation and container components](https://redux.js.org/docs/basics/UsageWithReact.html#presentational-and-container-components). Lets prepare the presentational component for article first.
+5. I would like to use the separation for [presentation and container components](https://redux.js.org/basics/usage-with-react#presentational-and-container-components). Lets prepare the presentational component for article first.
 ```
 import React, { Component } from 'react';
 
