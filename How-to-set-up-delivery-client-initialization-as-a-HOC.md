@@ -174,5 +174,4 @@ npm start
 ```
 
 Here you go, you gave your article loaded from Kentico Cloud.
-
 ![Article screen shot](https://raw.githubusercontent.com/Kentico/cloud-sample-app-react/master/docs/assets/HOC_article.png)
