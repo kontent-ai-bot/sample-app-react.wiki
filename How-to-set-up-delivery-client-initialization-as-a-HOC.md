@@ -54,7 +54,7 @@ const config = {
 }
 export default config;
 ```
-4. Last preparation step before react component implementation is to define the HOC. Last call the module ```wthDeliveryClient.js``` and define whenever this high order component is used, it will access to property called ```client``` configured by the configuration set up in previous step.
+4. Last preparation step before react component implementation is to define the HOC. Last call the module ```withDeliveryClient.js``` and define whenever this high order component is used, it will access to property called ```client``` configured by the configuration set up in previous step.
 ```
 export default function withDeliveryClient(config) {
 
