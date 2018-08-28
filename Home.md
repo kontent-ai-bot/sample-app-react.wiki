@@ -19,3 +19,4 @@ Welcome to the cloud-sample-app-react wiki!
 ## Forums
 * [Kentico Cloud Community Forums](https://forums.kenticocloud.com/)
 
+![Analytics](https://kentico-ga-beacon.azurewebsites.net/api/UA-69014260-4/Kentico/cloud-sample-app-react/wiki/Home?pixel)
