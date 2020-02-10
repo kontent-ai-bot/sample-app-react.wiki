@@ -9,7 +9,7 @@
 ## Documentation
 
 * [Tutorials](https://docs.kontent.ai/tutorials/develop-apps)
-* [API Reference](https://developer.kenticocloud.com/v1/reference)
+* [API Reference](https://docs.kontent.ai/reference/kentico-kontent-apis-overview)
 * [API changelog](https://docs.kontent.ai/reference/api-changelog)
 
 ## Product roadmap
